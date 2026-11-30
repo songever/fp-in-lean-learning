@@ -1,0 +1,5 @@
+-- 8.4. Indices, Parameters, and Universe Levels
+-- An inductive type may have the same universe level as a parameter,
+-- but it must be in a larger universe than its indices. This restriction
+-- is necessary to ensure that lean can be used as a theorem prover as well
+-- as a programming language--without it, Lean's logic would be inconsistent.
